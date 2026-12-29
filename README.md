@@ -1,12 +1,12 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,25:1a0533,50:2d0b4e,75:1a0533,100:0d0d0d&height=220&section=header&text=Atchaya%20Pandishelvam&fontSize=52&fontColor=f0c6ff&animation=twinkling&fontAlignY=40&desc=✦%20Cybersecurity%20Analyst%20%20·%20%20OSINT%20Engineer%20%20·%20%20AI%20%26%20Data%20Science%20✦&descAlignY=65&descSize=15&descColor=c084fc"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,25:1a0533,50:2d0b4e,75:1a0533,100:0d0d0d&height=220&section=header&text=Atchaya%20Pandishelvam&fontSize=52&fontColor=f0c6ff&animation=twinkling&fontAlignY=40&desc=✦%20Cybersecurity%20%26%20AI%20%20·%20%20Building%20SOC%20Skills%20%20·%20%20AI%20%26%20Data%20Science%20✦&descAlignY=65&descSize=15&descColor=c084fc"/>
 </div>
 
 <br/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=E879F9&center=true&vCenter=true&multiline=false&width=800&lines=🔐+Vulnerability+Assessment+%7C+Network+Security+%7C+Risk+Analysis;🕵️+OSINT+%7C+Breach+Detection+%7C+Threat+Intelligence;🤖+AI+%2B+Cybersecurity+%3D+Next-Gen+Defence;🛡️+Transforming+vulnerabilities+into+strategies;🌸+Open+to+SOC+%7C+InfoSec+%7C+OSINT+Roles+Worldwide)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=E879F9&center=true&vCenter=true&multiline=false&width=800&lines=🔐+Vulnerability+Assessment+%7C+Network+Security+%7C+Risk+Analysis;🕵️+OSINT+%7C+Breach+Detection+%7C+Threat+Intelligence;🤖+AI+%2B+Cybersecurity+%3D+Next-Gen+Defence;🛡️+Transforming+vulnerabilities+into+strategies;🌸+Building+SOC+Skills+Daily+%7C+SIEM+%7C+Threat+Detection)](https://git.io/typing-svg)
 
 </div>
 
@@ -21,6 +21,8 @@
 [![Gmail](https://img.shields.io/badge/Gmail-%230A0A0A?style=for-the-badge&logo=gmail&logoColor=e879f9)](mailto:atchayapandishelvam@gmail.com)
 &ensp;
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-%230A0A0A?style=for-the-badge&logo=tryhackme&logoColor=c084fc)](https://tryhackme.com/p/atchayapandishelvam)
+&ensp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-%230A0A0A?style=for-the-badge&logo=vercel&logoColor=e879f9)](https://atchaya-pandishelvam.vercel.app)
 &ensp;
 [![GitHub](https://img.shields.io/badge/GitHub-%230A0A0A?style=for-the-badge&logo=github&logoColor=e879f9)](https://github.com/Atchaya-1307)
 
