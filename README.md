@@ -1,12 +1,12 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,25:1a0533,50:2d0b4e,75:1a0533,100:0d0d0d&height=220&section=header&text=Atchaya%20Pandishelvam&fontSize=52&fontColor=f0c6ff&animation=twinkling&fontAlignY=40&desc=✦%20Cybersecurity%20%26%20AI%20%20·%20%20Building%20SOC%20Skills%20%20·%20%20AI%20%26%20Data%20Science%20✦&descAlignY=65&descSize=15&descColor=c084fc"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04121f,25:062a44,50:0a4d6e,75:062a44,100:04121f&height=220&section=header&text=Atchaya%20Pandishelvam&fontSize=52&fontColor=d6f4ff&animation=twinkling&fontAlignY=40&desc=✦%20Cybersecurity%20%26%20AI%20%20·%20%20Building%20SOC%20Skills%20%20·%20%20AI%20%26%20Data%20Science%20✦&descAlignY=65&descSize=15&descColor=38bdf8"/>
 </div>
 
 <br/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=E879F9&center=true&vCenter=true&multiline=false&width=800&lines=🔐+Vulnerability+Assessment+%7C+Network+Security+%7C+Risk+Analysis;🕵️+OSINT+%7C+Breach+Detection+%7C+Threat+Intelligence;🤖+AI+%2B+Cybersecurity+%3D+Next-Gen+Defence;🛡️+Transforming+vulnerabilities+into+strategies;🌸+Building+SOC+Skills+Daily+%7C+SIEM+%7C+Threat+Detection)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=800&color=22d3ee&center=true&vCenter=true&multiline=false&width=800&lines=🔐+Vulnerability+Assessment+%7C+Network+Security+%7C+Risk+Analysis;🕵️+OSINT+%7C+Breach+Detection+%7C+Threat+Intelligence;🤖+AI+%2B+Cybersecurity+%3D+Next-Gen+Defence;🛡️+Transforming+vulnerabilities+into+strategies;🌸+Building+SOC+Skills+Daily+%7C+SIEM+%7C+Threat+Detection)](https://git.io/typing-svg)
 
 </div>
 
@@ -14,17 +14,17 @@
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Atchaya-1307&style=for-the-badge&color=7c3aed&label=👁+PROFILE+VIEWS)](https://github.com/Atchaya-1307)
+[![Profile Views](https://komarev.com/ghpvc/?username=Atchaya-1307&style=for-the-badge&color=0284c7&label=👁+PROFILE+VIEWS)](https://github.com/Atchaya-1307)
 &ensp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A0A0A?style=for-the-badge&logo=linkedin&logoColor=c084fc)](https://www.linkedin.com/in/atchaya-ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A0A0A?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/atchaya-ai)
 &ensp;
-[![Gmail](https://img.shields.io/badge/Gmail-%230A0A0A?style=for-the-badge&logo=gmail&logoColor=e879f9)](mailto:atchayapandishelvam@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-%230A0A0A?style=for-the-badge&logo=gmail&logoColor=22d3ee)](mailto:atchayapandishelvam@gmail.com)
 &ensp;
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-%230A0A0A?style=for-the-badge&logo=tryhackme&logoColor=c084fc)](https://tryhackme.com/p/atchayapandishelvam)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-%230A0A0A?style=for-the-badge&logo=tryhackme&logoColor=38bdf8)](https://tryhackme.com/p/atchayapandishelvam)
 &ensp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-%230A0A0A?style=for-the-badge&logo=vercel&logoColor=e879f9)](https://atchaya-pandishelvam.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%230A0A0A?style=for-the-badge&logo=vercel&logoColor=22d3ee)](https://atchaya-pandishelvam.vercel.app)
 &ensp;
-[![GitHub](https://img.shields.io/badge/GitHub-%230A0A0A?style=for-the-badge&logo=github&logoColor=e879f9)](https://github.com/Atchaya-1307)
+[![GitHub](https://img.shields.io/badge/GitHub-%230A0A0A?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Atchaya-1307)
 
 </div>
 
@@ -92,49 +92,49 @@ class Atchaya:
 
 **— Languages & Scripting —**
 
-![Python](https://img.shields.io/badge/Python-1a0533?style=for-the-badge&logo=python&logoColor=e879f9)
-![Java](https://img.shields.io/badge/Java-1a0533?style=for-the-badge&logo=openjdk&logoColor=c084fc)
-![Bash](https://img.shields.io/badge/Bash-1a0533?style=for-the-badge&logo=gnubash&logoColor=e879f9)
-![SQL](https://img.shields.io/badge/SQL-1a0533?style=for-the-badge&logo=postgresql&logoColor=c084fc)
+![Python](https://img.shields.io/badge/Python-062a44?style=for-the-badge&logo=python&logoColor=22d3ee)
+![Java](https://img.shields.io/badge/Java-062a44?style=for-the-badge&logo=openjdk&logoColor=38bdf8)
+![Bash](https://img.shields.io/badge/Bash-062a44?style=for-the-badge&logo=gnubash&logoColor=22d3ee)
+![SQL](https://img.shields.io/badge/SQL-062a44?style=for-the-badge&logo=postgresql&logoColor=38bdf8)
 
 **— Security Tools —**
 
-![Nmap](https://img.shields.io/badge/Nmap-120026?style=for-the-badge&logo=nmap&logoColor=f0c6ff)
-![Nessus](https://img.shields.io/badge/Nessus-120026?style=for-the-badge&logo=tenable&logoColor=f0c6ff)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-120026?style=for-the-badge&logo=burpsuite&logoColor=f0c6ff)
-![Wireshark](https://img.shields.io/badge/Wireshark-120026?style=for-the-badge&logo=wireshark&logoColor=f0c6ff)
-![Nikto](https://img.shields.io/badge/Nikto-120026?style=for-the-badge&logo=linux&logoColor=f0c6ff)
+![Nmap](https://img.shields.io/badge/Nmap-07304d?style=for-the-badge&logo=nmap&logoColor=d6f4ff)
+![Nessus](https://img.shields.io/badge/Nessus-07304d?style=for-the-badge&logo=tenable&logoColor=d6f4ff)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-07304d?style=for-the-badge&logo=burpsuite&logoColor=d6f4ff)
+![Wireshark](https://img.shields.io/badge/Wireshark-07304d?style=for-the-badge&logo=wireshark&logoColor=d6f4ff)
+![Nikto](https://img.shields.io/badge/Nikto-07304d?style=for-the-badge&logo=linux&logoColor=d6f4ff)
 
 **— OSINT & Reconnaissance —**
 
-![Recon-ng](https://img.shields.io/badge/Recon--ng-1a0533?style=for-the-badge&logo=kalilinux&logoColor=e879f9)
-![Sherlock](https://img.shields.io/badge/Sherlock-1a0533?style=for-the-badge&logo=python&logoColor=c084fc)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-1a0533?style=for-the-badge&logo=virustotal&logoColor=e879f9)
-![HaveIBeenPwned](https://img.shields.io/badge/HaveIBeenPwned-1a0533?style=for-the-badge&logo=haveibeenpwned&logoColor=c084fc)
-![Dmitry](https://img.shields.io/badge/Dmitry-1a0533?style=for-the-badge&logo=linux&logoColor=e879f9)
-![Whois](https://img.shields.io/badge/Whois-1a0533?style=for-the-badge&logo=cloudflare&logoColor=c084fc)
+![Recon-ng](https://img.shields.io/badge/Recon--ng-062a44?style=for-the-badge&logo=kalilinux&logoColor=22d3ee)
+![Sherlock](https://img.shields.io/badge/Sherlock-062a44?style=for-the-badge&logo=python&logoColor=38bdf8)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-062a44?style=for-the-badge&logo=virustotal&logoColor=22d3ee)
+![HaveIBeenPwned](https://img.shields.io/badge/HaveIBeenPwned-062a44?style=for-the-badge&logo=haveibeenpwned&logoColor=38bdf8)
+![Dmitry](https://img.shields.io/badge/Dmitry-062a44?style=for-the-badge&logo=linux&logoColor=22d3ee)
+![Whois](https://img.shields.io/badge/Whois-062a44?style=for-the-badge&logo=cloudflare&logoColor=38bdf8)
 
 **— AI / Machine Learning —**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-120026?style=for-the-badge&logo=tensorflow&logoColor=f0c6ff)
-![LangChain](https://img.shields.io/badge/LangChain-120026?style=for-the-badge&logo=chainlink&logoColor=f0c6ff)
-![OpenAI](https://img.shields.io/badge/OpenAI-120026?style=for-the-badge&logo=openai&logoColor=f0c6ff)
-![FAISS](https://img.shields.io/badge/FAISS-120026?style=for-the-badge&logo=meta&logoColor=f0c6ff)
-![Roboflow](https://img.shields.io/badge/Roboflow-120026?style=for-the-badge&logo=roboflow&logoColor=f0c6ff)
-![Pinecone](https://img.shields.io/badge/Pinecone-120026?style=for-the-badge&logo=pinecone&logoColor=f0c6ff)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-07304d?style=for-the-badge&logo=tensorflow&logoColor=d6f4ff)
+![LangChain](https://img.shields.io/badge/LangChain-07304d?style=for-the-badge&logo=chainlink&logoColor=d6f4ff)
+![OpenAI](https://img.shields.io/badge/OpenAI-07304d?style=for-the-badge&logo=openai&logoColor=d6f4ff)
+![FAISS](https://img.shields.io/badge/FAISS-07304d?style=for-the-badge&logo=meta&logoColor=d6f4ff)
+![Roboflow](https://img.shields.io/badge/Roboflow-07304d?style=for-the-badge&logo=roboflow&logoColor=d6f4ff)
+![Pinecone](https://img.shields.io/badge/Pinecone-07304d?style=for-the-badge&logo=pinecone&logoColor=d6f4ff)
 
 **— Cloud & DevOps —**
 
-![Docker](https://img.shields.io/badge/Docker-1a0533?style=for-the-badge&logo=docker&logoColor=e879f9)
-![FastAPI](https://img.shields.io/badge/FastAPI-1a0533?style=for-the-badge&logo=fastapi&logoColor=c084fc)
-![Git](https://img.shields.io/badge/Git-1a0533?style=for-the-badge&logo=git&logoColor=e879f9)
-![GitHub](https://img.shields.io/badge/GitHub-1a0533?style=for-the-badge&logo=github&logoColor=c084fc)
+![Docker](https://img.shields.io/badge/Docker-062a44?style=for-the-badge&logo=docker&logoColor=22d3ee)
+![FastAPI](https://img.shields.io/badge/FastAPI-062a44?style=for-the-badge&logo=fastapi&logoColor=38bdf8)
+![Git](https://img.shields.io/badge/Git-062a44?style=for-the-badge&logo=git&logoColor=22d3ee)
+![GitHub](https://img.shields.io/badge/GitHub-062a44?style=for-the-badge&logo=github&logoColor=38bdf8)
 
 **— Databases —**
 
-![MySQL](https://img.shields.io/badge/MySQL-120026?style=for-the-badge&logo=mysql&logoColor=f0c6ff)
-![Oracle](https://img.shields.io/badge/Oracle-120026?style=for-the-badge&logo=oracle&logoColor=f0c6ff)
-![MongoDB](https://img.shields.io/badge/MongoDB-120026?style=for-the-badge&logo=mongodb&logoColor=f0c6ff)
+![MySQL](https://img.shields.io/badge/MySQL-07304d?style=for-the-badge&logo=mysql&logoColor=d6f4ff)
+![Oracle](https://img.shields.io/badge/Oracle-07304d?style=for-the-badge&logo=oracle&logoColor=d6f4ff)
+![MongoDB](https://img.shields.io/badge/MongoDB-07304d?style=for-the-badge&logo=mongodb&logoColor=d6f4ff)
 
 </div>
 
@@ -149,11 +149,11 @@ class Atchaya:
 <div align="center">
 
 <a href="https://github.com/Atchaya-1307">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Atchaya-1307&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=e879f9&icon_color=c084fc&text_color=f0c6ff&ring_color=7c3aed&border_radius=16"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Atchaya-1307&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=04121f&title_color=22d3ee&icon_color=38bdf8&text_color=d6f4ff&ring_color=0284c7&border_radius=16"/>
 </a>
 &ensp;
 <a href="https://github.com/Atchaya-1307">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atchaya-1307&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=e879f9&text_color=f0c6ff&langs_count=8&border_radius=16"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atchaya-1307&layout=compact&theme=github_dark&hide_border=true&bg_color=04121f&title_color=22d3ee&text_color=d6f4ff&langs_count=8&border_radius=16"/>
 </a>
 
 </div>
@@ -162,7 +162,7 @@ class Atchaya:
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Atchaya-1307&theme=tokyonight-duo&hide_border=true&background=0D0D0D&ring=E879F9&fire=c084fc&currStreakLabel=E879F9&sideLabels=c084fc&dates=a78bfa&currStreakNum=f0c6ff&sideNums=f0c6ff&stroke=0D0D0D&border_radius=16)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Atchaya-1307&theme=github_dark-duo&hide_border=true&background=0D0D0D&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee&sideLabels=38bdf8&dates=7dd3fc&currStreakNum=d6f4ff&sideNums=d6f4ff&stroke=0D0D0D&border_radius=16)](https://git.io/streak-stats)
 
 </div>
 
@@ -176,7 +176,7 @@ class Atchaya:
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Atchaya-1307&theme=tokyo-night&bg_color=0d0d0d&color=e879f9&line=c084fc&point=f0c6ff&area=true&hide_border=true&area_color=2d0b4e)](https://github.com/Atchaya-1307)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Atchaya-1307&theme=github-dark&bg_color=04121f&color=22d3ee&line=38bdf8&point=d6f4ff&area=true&hide_border=true&area_color=0a4d6e)](https://github.com/Atchaya-1307)
 
 </div>
 
@@ -190,7 +190,7 @@ class Atchaya:
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Atchaya-1307&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8)](https://github.com/Atchaya-1307)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=Atchaya-1307&theme=github_dark&no-frame=true&no-bg=true&row=1&column=7&margin-w=8)](https://github.com/Atchaya-1307)
 
 </div>
 
@@ -328,9 +328,9 @@ class Atchaya:
 
 ### ✦ &nbsp; Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-1a0533?style=for-the-badge&logo=linkedin&logoColor=e879f9)](https://www.linkedin.com/in/atchaya-ai)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-062a44?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/atchaya-ai)
 &ensp;
-[![Email](https://img.shields.io/badge/Send%20an%20Email-1a0533?style=for-the-badge&logo=gmail&logoColor=c084fc)](mailto:atchayapandishelvam@gmail.com)
+[![Email](https://img.shields.io/badge/Send%20an%20Email-062a44?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:atchayapandishelvam@gmail.com)
 
 <br/>
 
@@ -344,10 +344,10 @@ class Atchaya:
 
 <br/>
 
-*Made with 💜 by Atchaya Pandishelvam*
+*Made with 🌊 by Atchaya Pandishelvam*
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a0533,70:2d0b4e,100:1a0533&height=150&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04121f,40:062a44,70:0a4d6e,100:062a44&height=150&section=footer&animation=twinkling"/>
