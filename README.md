@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04121f,25:062a44,50:0a4d6e,75:062a44,100:04121f&height=220&section=header&text=Atchaya%20Pandishelvam&fontSize=52&fontColor=d6f4ff&animation=twinkling&fontAlignY=40&desc=✦%20Cybersecurity%20%26%20AI%20%20·%20%20Building%20SOC%20Skills%20%20·%20%20AI%20%26%20Data%20Science%20✦&descAlignY=65&descSize=15&descColor=38bdf8"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04121f,50:0a4d6e,100:04121f&height=220&section=header&text=Atchaya%20Pandishelvam&fontSize=52&fontColor=d6f4ff&desc=Cybersecurity%20and%20AI%20-%20Building%20SOC%20Skills&descAlignY=65&descSize=15&descColor=38bdf8"/>
 </div>
 
 <br/>
@@ -350,4 +350,4 @@ class Atchaya:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04121f,40:062a44,70:0a4d6e,100:062a44&height=150&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04121f,50:0a4d6e,100:04121f&height=150&section=footer"/>
